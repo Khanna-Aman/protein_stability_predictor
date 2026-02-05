@@ -14,18 +14,18 @@ A **production-grade** machine learning pipeline for predicting and optimizing p
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                              ORCHESTRATOR (run_all.py)                       │
+│                              ORCHESTRATOR (run_all.py)                      │
 └─────────────────────────────────────────────────────────────────────────────┘
                                        │
     ┌──────────────┬──────────────┬────┴────┬──────────────┬──────────────┐
     ▼              ▼              ▼         ▼              ▼              ▼
-┌────────┐   ┌──────────┐   ┌─────────────────────────┐   ┌────────┐   ┌────────┐
-│Phase 1 │   │ Phase 2  │   │        Phase 3          │   │Phase 4 │   │Phase 5 │
-│ Data   │──▶│ Feature  │──▶│ ┌───────┬───────┬─────┐ │──▶│ NSGA-II│──▶│Validate│
-│Ingest  │   │Engineering│   │ │Engine │Engine │Engine│ │   │Optimize│   │& SHAP  │
-└────────┘   └──────────┘   │ │A: RAG │B: TRIZ│C: MSA│ │   └────────┘   └────────┘
-                            │ └───────┴───────┴─────┘ │
-                            └─────────────────────────┘
+┌────────┐    ┌───────────┐    ┌──────────────────────────┐    ┌─────────┐   ┌────────┐
+│Phase 1 │    │ Phase 2   │    │        Phase 3           │    │ Phase 4 │   │Phase 5 │
+│ Data   │──▶│ Feature   │ ──▶│ ┌───────┬───────┬──────┐ │──▶│ NSGA-II │──▶│Validate│
+│Ingest  │    │Engineering│    │ │Engine │Engine │Engine│ │    │Optimize │   │& SHAP  │
+└────────┘    └───────────┘    │ │A: RAG │B: TRIZ│C: MSA│ │    └─────────┘   └────────┘
+                               │ └───────┴───────┴──────┘ │
+                               └──────────────────────────┘
 ```
 
 ### Pipeline Components

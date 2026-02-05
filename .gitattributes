@@ -1,0 +1,27 @@
+# Enforce LF for shell scripts (so they work on Linux/Mac)
+*.sh text eol=lf
+
+# Standard text files (auto-convert)
+*.py text
+*.md text
+*.txt text
+*.bat text
+*.json text
+*.yaml text
+*.yml text
+gitignore text
+LICENSE text
+
+# Binary files (do not modify)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.pkl binary
+*.ent binary
+*.pdb binary
+*.dll binary
+*.exe binary
+*.so binary
